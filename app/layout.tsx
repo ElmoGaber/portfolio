@@ -1,12 +1,15 @@
 import "./globals.css"
-import { Inter } from "next/font/google"
+import localFont from "next/font/local"
 import type React from "react"
 import { ThemeProvider } from "./providers/theme-provider"
 import { LanguageProvider } from "./providers/language-provider"
 import ThemeControlsFixed from "./components/theme-controls-fixed"
 import AIChatbot from "./components/ai-chatbot"
 
-const inter = Inter({ subsets: ["latin"] })
+const inter = localFont({
+  src: "../public/fonts/inter-latin.woff2",
+  weight: "100 900",
+})
 
 export const metadata = {
   title: "Momen Tarek - AI & Tech Portfolio",
