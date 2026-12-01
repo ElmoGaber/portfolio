@@ -44,7 +44,7 @@ export default function Header() {
     { href: "#achievements", label: t("achievements"), icon: <FaTrophy /> },
     { href: "#testimonials", label: t("testimonials"), icon: <FaComments /> },
     { href: "#contact", label: t("contact"), icon: <FaEnvelope /> },
-    { href: "/cv", label: t("cv"), icon: <FaFileAlt /> },
+    { href: `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/cv`, label: t("cv"), icon: <FaFileAlt /> },
   ]
 
   return (
