@@ -1,6 +1,7 @@
 "use client"
 
 import { FaGithub, FaLinkedin, FaTwitter, FaGlobe, FaEnvelope, FaPhone, FaMapMarkerAlt } from "react-icons/fa"
+import resume from "../data/resume.json"
 
 export default function CV() {
   return (
@@ -49,13 +50,7 @@ export default function CV() {
         {/* Summary */}
         <div className="bg-secondary rounded-lg p-8 mb-10">
           <h3 className="text-xl font-semibold mb-4 text-primary">Summary</h3>
-          <p className="text-gray-300">
-            AI & Web Developer Engineer with a data science focus seeking a role in an impactful organization.
-            Possesses 4 years of experience in Java, Python, and C++, and 3 years in writing efficient code. Fluent in
-            English, German and Spanish. Has 2 years of experience in demanding environments, and is detail-oriented,
-            organized, and customer-focused. Forward-thinking professional capable of handling multiple projects, and skilled in design software (Adobe Photoshop, Illustrator, Figma, Canva, and Affinity
-            Designer), portfolio creation, and practical work experience.
-          </p>
+          <p className="text-gray-300">{resume.summary}</p>
         </div>
 
         {/* Education */}

@@ -9,8 +9,15 @@ export default function Achievements() {
 
   const achievements = [
     {
+      title: "Rally Competition Quarter-Finalist",
+      description: "Reached the quarter-finals of the competition after presenting my project in the Rally Competition.",
+      icon: <FaMedal className="text-yellow-500 text-3xl" />,
+      year: "Spring 2026",
+      category: "Academic",
+    },
+    {
       title: "AI Pioneers Community Volunteer",
-      description: "Volunteer in AI Pioneers Community in ML Section at Delta University for Science and Technology.",
+      description: "Volunteer in the Machine Learning Section of the AI Pioneers Community at Delta University for Science and Technology.",
       icon: <FaAward className="text-yellow-500 text-3xl" />,
       year: "Spring 2025",
       category: "Service",
@@ -24,9 +31,9 @@ export default function Achievements() {
     },
     {
       title: "Outstanding Student",
-      description: "Recognized at the level of my college in the scientific day of the college.",
+      description: "Recognized as an Outstanding Student at the college level during the College Scientific Day.",
       icon: <FaTrophy className="text-yellow-500 text-3xl" />,
-      year: "2023",
+      year: "Spring 2023",
       category: "Academic",
     },
     {
@@ -45,9 +52,9 @@ export default function Achievements() {
     },
     {
       title: "ICPC Volunteer",
-      description: "Volunteered in International Collegiate Programming Contest at Delta University.",
+      description: "Volunteer in the Media Section of the International Collegiate Programming Contest at Delta University for Science and Technology.",
       icon: <FaAward className="text-yellow-500 text-3xl" />,
-      year: "2025",
+      year: "Spring 2025",
       category: "Service",
     },
     {
@@ -65,6 +72,8 @@ export default function Achievements() {
       category: "Professional",
     },
   ]
+
+  achievements.sort((a, b) => Number(b.year.match(/\d{4}/)?.[0] ?? 0) - Number(a.year.match(/\d{4}/)?.[0] ?? 0))
 
   const container = {
     hidden: { opacity: 0 },

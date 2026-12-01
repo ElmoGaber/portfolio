@@ -1,7 +1,7 @@
 "use client"
 
 import { motion } from "framer-motion"
-import { FaGraduationCap, FaLaptopCode, FaBook, FaCertificate, FaAward } from "react-icons/fa"
+import { FaGraduationCap, FaBook, FaCertificate, FaAward } from "react-icons/fa"
 import { useLanguage } from "../providers/language-provider"
 
 export default function Education() {
@@ -9,36 +9,33 @@ export default function Education() {
 
   const educationData = [
     {
+      institution: "Damietta University",
+      degree: "Master of Science in Computer Science — Specialization: Artificial Intelligence",
+      period: "Current",
+      location: "Damietta, Egypt",
+      icon: <FaGraduationCap className="text-primary text-3xl" />,
+    },
+    {
       institution: "Delta University for Science and Technology",
       degree: "Bachelor of Computers & Artificial Intelligence Department of AI",
       period: "07/2022 – Current",
       location: "Gamesa, Egypt",
       icon: <FaGraduationCap className="text-primary text-3xl" />,
     },
-    {
-      institution: "Information Technology Industry Development Agency- ITIDA&E-Youth",
-      degree: "ITIDA GIGs Generative AI Round 6 Course",
-      period: "06/2025 – 09/2025",
-      location: "Cairo, Egypt",
-      icon: <FaLaptopCode className="text-primary text-3xl" />,
-    },
-    {
-      institution: "Digital Egypt Pioneers Initiative - DEPI",
-      degree: "Microsoft Machine Learning Course",
-      period: "08/2024 – 05/2025",
-      location: "Cairo, Egypt",
-      icon: <FaLaptopCode className="text-primary text-3xl" />,
-    },
-    {
-      institution: "Information Technology Industry Development Agency- ITIDA",
-      degree: "AI for Software Developers Course",
-      period: "11/2023 – 08/2024",
-      location: "Cairo, Egypt",
-      icon: <FaLaptopCode className="text-primary text-3xl" />,
-    },
   ]
 
   const coursesData = [
+    {
+      provider: "Certifications & Professional Training",
+      courses: [
+        "Generative AI — ITIDA GIGs (2025)",
+        "ML Course — Digital Egypt Pioneers Initiative (2025)",
+        "AI for Software Developers — ITIDA (2024)",
+        "Web Dev Fundamentals — IBM SkillsBuild (2025)",
+        "Full Stack Web Dev Diploma — Route IT (2024)",
+        "Web Development — ITIDA/TIEC/Creativa (2024)",
+      ],
+    },
     {
       provider: "Coursera (2024)",
       courses: [

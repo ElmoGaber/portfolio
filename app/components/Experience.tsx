@@ -1,286 +1,80 @@
 "use client"
 
 import { useState } from "react"
-import { motion, AnimatePresence } from "framer-motion"
-import {
-  FaBriefcase,
-  FaCode,
-  FaMobileAlt,
-  FaPaintBrush,
-  FaChevronDown,
-  FaCalendarAlt,
-  FaMapMarkerAlt,
-} from "react-icons/fa"
+import { AnimatePresence, motion } from "framer-motion"
+import { FaBriefcase, FaCode, FaMobileAlt, FaPaintBrush, FaChevronDown, FaCalendarAlt, FaMapMarkerAlt } from "react-icons/fa"
+import resume from "../data/resume.json"
 import { useLanguage } from "../providers/language-provider"
+
+const experiences = [...resume.experience].sort((a, b) => {
+  const startDate = (period: string) => {
+    const monthNames = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+    const match = period.match(/([A-Za-z]{3})\s+((?:19|20)\d{2})/)
+    const year = Number(match?.[2] ?? period.match(/(?:19|20)\d{2}/)?.[0] ?? 0)
+    const month = match ? monthNames.indexOf(match[1]) : 0
+    return year * 12 + month
+  }
+  return startDate(b.period) - startDate(a.period)
+})
+
+function getExperienceIcon(title: string) {
+  if (/design|ui\/ux/i.test(title)) return <FaPaintBrush />
+  if (/mobile|flutter|dart/i.test(title)) return <FaMobileAlt />
+  if (/developer|engineer|AI/i.test(title)) return <FaCode />
+  return <FaBriefcase />
+}
 
 export default function Experience() {
   const [expandedId, setExpandedId] = useState<number | null>(null)
   const { t } = useLanguage()
 
-  const toggleExpand = (id: number) => {
-    setExpandedId(expandedId === id ? null : id)
-  }
-
-  const experiences = [
-    {
-      id: 1,
-      title: "Full Stack Engineer",
-      company: "E-Tronic Company",
-      location: "Damietta, Egypt",
-      date: "04/2025 - Current",
-      description: [
-        "Skilled in TypeScript, Next.js, and Tailwind CSS experienced in building both front-end interfaces and back-end logic with secure and efficient APIs.",
-        "I deliver scalable, high-performance web applications with clean, maintainable code.",
-      ],
-      icon: <FaCode />,
-      color: "from-green-600 to-green-800",
-    },
-    {
-      id: 2,
-      title: "Python Engineer Freelancer",
-      company: "Upwork Freelance",
-      location: "Damaietta, Egypt",
-      date: "2024 - Present",
-      description: [
-        "Proficient in Python frameworks (Django, Flask) and libraries (Pandas, NumPy) with a strong background in web development.",
-        "Expertise in database management, RESTful APIs, and cloud services, with excellent problem-solving skills.",
-        "Developing custom machine learning models and AI solutions across NLP, computer vision, and data analysis, addressing varied client needs efficiently.",
-      ],
-      icon: <FaCode />,
-      color: "from-blue-600 to-blue-800",
-    },
-    {
-      id: 3,
-      title: "Mobile App Intern",
-      company: "Custom Tech",
-      location: "Damaietta, Egypt",
-      date: "2024",
-      description: [
-        "Assisted in development of the front end of a mobile application for iOS/Android using Dart and the Flutter framework.",
-        "Worked with Google Firebase to manage user inputted data across multiple platforms including web and mobile apps.",
-      ],
-      icon: <FaMobileAlt />,
-      color: "from-indigo-600 to-indigo-800",
-    },
-    {
-      id: 4,
-      title: "Artificial Intelligence Intern",
-      company: "Codsoft Company",
-      location: "Cairo, Egypt",
-      date: "2023 - 2024",
-      description: [
-        "Developed Chatbots, Face Recognition, and Image Captioning models.",
-        "Worked on Machine Learning pipelines for automation.",
-        "Increased prediction accuracy by 30%.",
-      ],
-      icon: <FaCode />,
-      color: "from-purple-600 to-purple-800",
-    },
-    {
-      id: 5,
-      title: "Flutter & Mobile Intern",
-      company: "AMIT Academy",
-      location: "Cairo, Egypt",
-      date: "2023",
-      description: [
-        "Collaborated with team members using version control systems such as Git to organize modifications and assign tasks.",
-      ],
-      icon: <FaMobileAlt />,
-      color: "from-teal-600 to-teal-800",
-    },
-    {
-      id: 6,
-      title: "Data Analytics Consulting Intern",
-      company: "Forage Company",
-      location: "Damaietta, Egypt",
-      date: "2023",
-      description: [
-        "Performed Exploratory Data Analysis (EDA) and predictive modeling.",
-        "Built dashboards using Power BI & Tableau in: Exploratory Data Analysis, Data Modeling, Model Building and Interpretation, Machine Learning Production, Quality Assurance.",
-      ],
-      icon: <FaBriefcase />,
-      color: "from-cyan-600 to-cyan-800",
-    },
-    {
-      id: 7,
-      title: "AI Developer Intern",
-      company: "Instant Software Company",
-      location: "Cairo, Egypt",
-      date: "2022",
-      description: [
-        "Built AI-powered applications for real-world automation.",
-        "Integrated ML models into web applications for analytics & automation.",
-      ],
-      icon: <FaCode />,
-      color: "from-violet-600 to-violet-800",
-    },
-    {
-      id: 8,
-      title: "AI Developer Intern",
-      company: "Route Software Development Academy",
-      location: "Cairo, Egypt",
-      date: "2022",
-      description: [
-        "Developed a Convolutional Neural Network (CNN) model for real-time facial emotion detection, enabling applications in sentiment analysis and user experience enhancement.",
-        "Built AI-powered applications for real-world automation.",
-      ],
-      icon: <FaCode />,
-      color: "from-blue-700 to-purple-700",
-    },
-    {
-      id: 9,
-      title: "Front End Developer Intern",
-      company: "BlackStone eIT",
-      location: "Mansoura, Egypt",
-      date: "2021 - 2022",
-      description: [
-        "Proficiency in HTML, CSS, and JavaScript.",
-        "Familiarity with Frameworks and Libraries. Exposure to popular front-end technologies such as React, Angular.",
-        "The ability to create responsive layouts, implement design principles.",
-      ],
-      icon: <FaCode />,
-      color: "from-slate-600 to-slate-800",
-    },
-    {
-      id: 10,
-      title: "Junior Graphic Designer",
-      company: "Egy Designer Company",
-      location: "Damaietta, Egypt",
-      date: "2019 - 2021",
-      description: [
-        "Strong foundation in design principles with proficiency in Adobe Creative Suite, Figma, and Canva.",
-        "Experienced in typography, layout, and color theory, creating visual content for both digital and print.",
-        "Eager to work in dynamic teams.",
-      ],
-      icon: <FaPaintBrush />,
-      color: "from-emerald-600 to-emerald-800",
-    },
-  ]
-
-  const container = {
-    hidden: { opacity: 0 },
-    show: {
-      opacity: 1,
-      transition: {
-        staggerChildren: 0.1,
-      },
-    },
-  }
-
-  const item = {
-    hidden: { opacity: 0, y: 20 },
-    show: { opacity: 1, y: 0, transition: { duration: 0.5 } },
-  }
-
   return (
     <section id="experience" className="py-20 bg-background">
       <div className="container mx-auto px-6">
-        <motion.div
-          initial={{ opacity: 0, y: -20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5 }}
-          viewport={{ once: true }}
-          className="text-center mb-16"
-        >
+        <motion.div initial={{ opacity: 0, y: -20 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }} viewport={{ once: true }} className="text-center mb-16">
           <h2 className="text-3xl font-bold text-foreground">{t("experienceTitle")}</h2>
           <p className="mt-4 text-muted-foreground max-w-2xl mx-auto">{t("experienceSubtitle")}</p>
         </motion.div>
 
-        <motion.div
-          variants={container}
-          initial="hidden"
-          whileInView="show"
-          viewport={{ once: true }}
-          className="max-w-4xl mx-auto space-y-6"
-        >
-          {experiences.map((exp) => (
-            <motion.div
-              key={exp.id}
-              variants={item}
-              className="bg-card rounded-lg overflow-hidden shadow-md border border-border"
-              whileHover={{
-                y: -5,
-                boxShadow: "0 10px 25px -5px rgba(59, 130, 246, 0.2)",
-              }}
-            >
-              <motion.div
-                className={`bg-gradient-to-r ${exp.color} p-4 cursor-pointer`}
-                onClick={() => toggleExpand(exp.id)}
-                whileTap={{ scale: 0.98 }}
-              >
-                <div className="flex justify-between items-center">
-                  <div className="flex items-center gap-4">
-                    <div className="bg-white p-2 rounded-full text-primary">{exp.icon}</div>
-                    <div>
-                      <h3 className="text-white text-xl font-semibold">{exp.title}</h3>
-                      <div className="flex flex-wrap gap-x-4 gap-y-1 text-white/80 text-sm mt-1">
-                        <span className="flex items-center gap-1">
-                          <FaBriefcase className="text-xs" /> {exp.company}
+        <div className="max-w-4xl mx-auto space-y-6">
+          {experiences.map((exp, index) => {
+            const isExpanded = expandedId === index
+            const workType = /freelanc/i.test(exp.title) ? "Freelance" : /intern/i.test(exp.title) ? "Internship" : /mentor/i.test(exp.title) ? "Mentorship" : "Employment"
+            return (
+              <motion.article key={`${exp.company}-${exp.title}-${exp.period}`} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 0.4, delay: Math.min(index * 0.035, 0.3) }} viewport={{ once: true }} className="bg-card rounded-lg overflow-hidden shadow-md border border-border">
+                <button type="button" aria-expanded={isExpanded} onClick={() => setExpandedId(isExpanded ? null : index)} className="w-full text-left bg-gradient-to-r from-primary/80 to-primary p-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-inset">
+                  <div className="flex justify-between items-center gap-4">
+                    <div className="flex items-center gap-4 min-w-0">
+                      <span className="bg-white p-2 rounded-full text-primary shrink-0">{getExperienceIcon(exp.title)}</span>
+                      <span className="min-w-0">
+                        <span className="text-white text-lg sm:text-xl font-semibold block">{exp.title}</span>
+                        <span className="flex flex-wrap gap-x-4 gap-y-1 text-white/80 text-sm mt-1">
+                          <span className="flex items-center gap-1"><FaBriefcase className="text-xs" />{exp.company}</span>
+                          <span className="flex items-center gap-1"><FaCalendarAlt className="text-xs" />{exp.period}</span>
+                          <span className="flex items-center gap-1"><FaMapMarkerAlt className="text-xs" />{exp.location}</span>
                         </span>
-                        <span className="flex items-center gap-1">
-                          <FaCalendarAlt className="text-xs" /> {exp.date}
-                        </span>
-                        <span className="flex items-center gap-1">
-                          <FaMapMarkerAlt className="text-xs" /> {exp.location}
-                        </span>
-                      </div>
+                      </span>
                     </div>
+                    <span className="text-white text-xs font-medium border border-white/40 rounded-full px-2 py-1 shrink-0 hidden sm:inline">{workType}</span>
+                    <motion.span className="text-white shrink-0" animate={{ rotate: isExpanded ? 180 : 0 }} transition={{ duration: 0.25 }}><FaChevronDown aria-hidden="true" /></motion.span>
                   </div>
-                  <motion.div
-                    className="text-white"
-                    animate={{ rotate: expandedId === exp.id ? 180 : 0 }}
-                    transition={{ duration: 0.3 }}
-                  >
-                    <FaChevronDown />
-                  </motion.div>
-                </div>
-              </motion.div>
-
-              <AnimatePresence>
-                {expandedId === exp.id && (
-                  <motion.div
-                    initial={{ height: 0, opacity: 0 }}
-                    animate={{ height: "auto", opacity: 1 }}
-                    exit={{ height: 0, opacity: 0 }}
-                    transition={{ duration: 0.3 }}
-                    className="overflow-hidden"
-                  >
+                </button>
+                <AnimatePresence initial={false}>
+                  {isExpanded && <motion.div initial={{ height: 0, opacity: 0 }} animate={{ height: "auto", opacity: 1 }} exit={{ height: 0, opacity: 0 }} transition={{ duration: 0.25 }} className="overflow-hidden">
                     <div className="p-6 bg-card">
-                      <ul className="space-y-3">
-                        {exp.description.map((item, index) => (
-                          <motion.li
-                            key={index}
-                            initial={{ opacity: 0, x: -10 }}
-                            animate={{ opacity: 1, x: 0 }}
-                            transition={{ delay: index * 0.1 }}
-                            className="flex items-start"
-                          >
-                            <span className="inline-block w-2 h-2 bg-primary rounded-full mt-2 mr-2 flex-shrink-0"></span>
-                            <span className="text-card-foreground">{item}</span>
-                          </motion.li>
-                        ))}
-                      </ul>
+                      <span className="sm:hidden inline-flex text-xs font-medium border border-border rounded-full px-2 py-1 mb-4 text-muted-foreground">{workType}</span>
+                      {exp.stack && <p className="text-sm text-primary font-medium mb-4"><span className="text-muted-foreground">Tech stack: </span>{exp.stack}</p>}
+                      <ul className="space-y-3">{exp.bullets.map((bullet, bulletIndex) => <li key={bulletIndex} className="flex items-start gap-2 text-card-foreground"><span className="inline-block w-2 h-2 bg-primary rounded-full mt-2 shrink-0" /><span>{bullet}</span></li>)}</ul>
                     </div>
-                  </motion.div>
-                )}
-              </AnimatePresence>
-            </motion.div>
-          ))}
-        </motion.div>
+                  </motion.div>}
+                </AnimatePresence>
+              </motion.article>
+            )
+          })}
+        </div>
 
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5, delay: 0.3 }}
-          viewport={{ once: true }}
-          className="text-center mt-12"
-        >
-          <a
-            href="/cv"
-            className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-6 py-3 rounded-full hover:bg-accent transition duration-300 shadow-lg shadow-primary/20"
-          >
-            {t("viewFullResume")}
-          </a>
+        <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.3 }} viewport={{ once: true }} className="text-center mt-12">
+          <a href="/cv" className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-6 py-3 rounded-full hover:bg-accent transition duration-300 shadow-lg shadow-primary/20">{t("viewFullResume")}</a>
         </motion.div>
       </div>
     </section>
