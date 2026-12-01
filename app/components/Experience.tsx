@@ -74,7 +74,7 @@ export default function Experience() {
         </div>
 
         <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.3 }} viewport={{ once: true }} className="text-center mt-12">
-          <a href="/cv" className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-6 py-3 rounded-full hover:bg-accent transition duration-300 shadow-lg shadow-primary/20">{t("viewFullResume")}</a>
+          <a href={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/cv`} className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-6 py-3 rounded-full hover:bg-accent transition duration-300 shadow-lg shadow-primary/20">{t("viewFullResume")}</a>
         </motion.div>
       </div>
     </section>

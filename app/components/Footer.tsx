@@ -28,7 +28,7 @@ export default function Footer() {
     { href: "/", label: t("home") },
     { href: "#about", label: t("about") },
     { href: "#projects", label: t("projects") },
-    { href: "/cv", label: t("cv") },
+    { href: `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/cv`, label: t("cv") },
   ]
 
   const socialLinks = [

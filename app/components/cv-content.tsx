@@ -4,6 +4,8 @@ import { FaDownload, FaExternalLinkAlt, FaFileAlt, FaMapMarkerAlt, FaPhone, FaEn
 import resume from "../data/resume.json"
 
 export default function CVContent() {
+  const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? ""
+
   return (
     <section className="py-16 bg-background">
       <div className="container mx-auto px-4 sm:px-6">
@@ -30,14 +32,14 @@ export default function CVContent() {
 
           <div className="mb-8 flex flex-wrap justify-center gap-3">
             <a
-              href="/Momen-Tarek-CV-Updated.pdf"
+              href={`${basePath}/Momen-Tarek-CV-Updated.pdf`}
               download
               className="inline-flex min-h-11 items-center gap-2 rounded-full bg-primary px-5 py-3 font-semibold text-primary-foreground transition hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
             >
               <FaDownload aria-hidden="true" /> Download updated PDF
             </a>
             <a
-              href="/Momen-Tarek-CV-Updated.html"
+              href={`${basePath}/Momen-Tarek-CV-Updated.html`}
               target="_blank"
               rel="noreferrer"
               className="inline-flex min-h-11 items-center gap-2 rounded-full border border-border bg-card px-5 py-3 font-semibold text-foreground transition hover:border-primary hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
@@ -45,7 +47,7 @@ export default function CVContent() {
               <FaFileAlt aria-hidden="true" /> Editable HTML version <FaExternalLinkAlt className="text-xs" aria-hidden="true" />
             </a>
             <a
-              href="/Momen-Tarek-CV.pdf"
+              href={`${basePath}/Momen-Tarek-CV.pdf`}
               target="_blank"
               rel="noreferrer"
               className="inline-flex min-h-11 items-center gap-2 rounded-full border border-border px-5 py-3 text-sm text-foreground/75 transition hover:border-primary hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
@@ -57,7 +59,7 @@ export default function CVContent() {
           <div className="overflow-hidden rounded-xl border border-border bg-card shadow-xl">
             <iframe
               title={`${resume.name} updated CV preview`}
-              src="/Momen-Tarek-CV-Updated.html"
+              src={`${basePath}/Momen-Tarek-CV-Updated.html`}
               className="h-[1050px] w-full bg-white sm:h-[1250px] lg:h-[1450px]"
             />
           </div>
