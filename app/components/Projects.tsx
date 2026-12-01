@@ -15,6 +15,30 @@ export default function Projects() {
 
   const projects = [
     {
+      title: "NovaGates — Enterprise Platform",
+      description: "Debugged and enhanced enterprise platform modules, including dashboards, admin workflows, database integration, OIDC authentication, and AI workflows. Improved operational efficiency by 40% through platform enhancements and system optimization.",
+      mainImage: "https://images.unsplash.com/photo-1551288049-bebda4e3b8e8?q=80&w=2940&auto=format&fit=crop",
+      images: [{ url: "https://images.unsplash.com/photo-1551288049-bebda4e3b8e8?q=80&w=2940&auto=format&fit=crop", alt: "Enterprise analytics dashboard" }],
+      tags: ["Next.js", "React.js", "TypeScript", "FastAPI", "MongoDB", "Redis", "Docker"],
+      github: "",
+      demo: "#",
+      category: "Web",
+      year: "2026",
+      featured: true,
+    },
+    {
+      title: "Agrifo — Crop Intelligence Platform",
+      description: "Developed 8–12 API endpoints for crop intelligence and CRUD services using dependency injection, middleware, async/await, and LINQ. Implemented Redis caching, Hangfire background jobs, and Serilog/OpenTelemetry, improving backend processing efficiency by 20%.",
+      mainImage: "https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=2940&auto=format&fit=crop",
+      images: [{ url: "https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=2940&auto=format&fit=crop", alt: "Crop intelligence and agriculture" }],
+      tags: ["ASP.NET Core", "EF Core", "T-SQL", "JWT", "Swagger", "LINQ", "Hangfire", "Serilog", "OpenTelemetry"],
+      github: "",
+      demo: "#",
+      category: "Web",
+      year: "2026",
+      featured: true,
+    },
+    {
       title: "Judicial3D Sketch to Reality",
       description:
         "Transform Your Sketches into 3D Models. Our advanced AI technology converts your hand-drawn sketches into stunning 3D models in seconds. Experience the future of creative design today.",
@@ -393,9 +417,9 @@ export default function Projects() {
       featured: true,
     },
     {
-      title: "Medical RAG ChatBot",
+      title: "Medical RAG Chatbot",
       description:
-        "Built an intelligent medical AI agent using LlamaIndex, Groq's LLaMA 3.3 7B, and HuggingFace Embeddings. The agent can answer questions about medical records and provide intelligent insights.",
+        "Developed a Retrieval-Augmented Generation pipeline using LlamaIndex, LLaMA 3.3, and Hugging Face embeddings. Implemented context-aware response generation to improve the relevance of medical information retrieval and conversational interactions.",
       mainImage: "https://images.unsplash.com/photo-1576091160550-2173dba999ef?q=80&w=2940&auto=format&fit=crop",
       images: [
         {
@@ -411,7 +435,7 @@ export default function Projects() {
           alt: "Medical data processing",
         },
       ],
-      tags: ["RAG", "LLM", "Healthcare AI"],
+      tags: ["C#", "ASP.NET Core", "WebSockets", "Python", "Hugging Face", "RAG", "LlamaIndex", "LLaMA 3.3"],
       github: "https://github.com/ElmoGaber",
       demo: "",
       category: "AI/ML",
@@ -679,9 +703,9 @@ export default function Projects() {
       featured: true,
     },
     {
-      title: "RestoPoint Restaurant Management Platform",
+      title: "RestoPoint — Restaurant ERP & POS",
       description:
-        "Built a full-stack restaurant management system featuring POS, table reservations, kitchen display system (KDS), online ordering, payment integration, and analytics dashboard.",
+        "Integrated four core modules through REST APIs: POS, reservations, Kitchen Display System (KDS), and online ordering. Connected the modules through a shared PostgreSQL backend to support unified restaurant operations.",
       mainImage: "https://images.unsplash.com/photo-1552566626-52f8b828add9?q=80&w=1200&auto=format&fit=crop",
       images: [
         {
@@ -697,7 +721,7 @@ export default function Projects() {
           alt: "Kitchen display system",
         },
       ],
-      tags: ["Restaurant", "POS System", "Order Management"],
+      tags: ["Angular", "TypeScript", "Google Cloud Platform", "API Gateway", "PostgreSQL"],
       github: "https://github.com/ElmoGaber",
       demo: "",
       category: "Web",
@@ -705,9 +729,9 @@ export default function Projects() {
       featured: true,
     },
     {
-      title: "SmilePro Clinic Management System",
+      title: "SmilePro — Clinic Management System",
       description:
-        "Built a full-stack clinic management and appointment booking platform with responsive design, admin dashboard, WhatsApp integration, patient management, and real-time scheduling features, improving clinic workflow and patient engagement.",
+        "Developed an integrated clinic management solution featuring automated appointment reminders and an administrative dashboard. Reduced missed appointments by 35% through automated communication and appointment management workflows.",
       mainImage: "https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=1200&q=80",
       images: [
         {
@@ -723,11 +747,11 @@ export default function Projects() {
           alt: "Patient management interface",
         },
       ],
-      tags: ["Healthcare", "Clinic Management", "WhatsApp Integration"],
+      tags: ["Node.js", "Express.js", "REST APIs", "Webhooks", "OAuth2", "CI/CD", "WhatsApp", "MUI", "Framer Motion"],
       github: "https://github.com/ElmoGaber",
       demo: "",
       category: "Web",
-      year: "2025",
+      year: "2026",
       featured: true,
     },
   ]
@@ -837,17 +861,18 @@ export default function Projects() {
                     whileHover={{ opacity: 1 }}
                   >
                     <div className="flex gap-3">
-                      <motion.a
+                      {project.github && <motion.a
                         href={project.github}
                         target="_blank"
                         rel="noopener noreferrer"
+                        aria-label={`View ${project.title} source code`}
                         className="bg-white/20 backdrop-blur-sm text-white p-3 rounded-full hover:bg-white/30 transition-colors"
                         whileHover={{ scale: 1.1 }}
                         whileTap={{ scale: 0.9 }}
                       >
                         <FaGithub size={20} />
-                      </motion.a>
-                      {project.demo !== "#" && (
+                      </motion.a>}
+                      {project.demo && project.demo !== "#" && (
                         <motion.a
                           href={project.demo}
                           target="_blank"
@@ -890,7 +915,7 @@ export default function Projects() {
 
                   {/* Links */}
                   <div className="flex gap-3">
-                    <a
+                    {project.github && <a
                       href={project.github}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -898,8 +923,8 @@ export default function Projects() {
                     >
                       <FaGithub />
                       <span className="text-sm">Code</span>
-                    </a>
-                    {project.demo !== "#" && (
+                    </a>}
+                    {project.demo && project.demo !== "#" && (
                       <a
                         href={project.demo}
                         target="_blank"

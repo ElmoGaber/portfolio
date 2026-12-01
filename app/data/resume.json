@@ -1,0 +1,401 @@
+{
+  "name": "Momen Tarek Gaber",
+  "headline": "AI & Full-Stack Software Engineer",
+  "location": "New Damietta, Damietta, Egypt",
+  "phone": "+201019822648",
+  "email": "momen2004tarek@gmail.com",
+  "website": "https://linktr.ee/Momen_Gaber",
+  "github": "https://github.com/ElmoGaber",
+  "summary": "AI & Full-Stack Software Engineer with hands-on experience developing AI-powered applications, backend systems, and scalable web solutions. Skilled in Python, C#, ASP.NET Core, FastAPI, React, and modern AI technologies, including Machine Learning, Deep Learning, LLMs, RAG, and AI Agents. Experienced in building RESTful APIs, working with databases and external services, and deploying containerized applications using Docker. Strong problem-solving and analytical skills, with experience collaborating in development teams and delivering practical software solutions.",
+  "education": [
+    {
+      "degree": "Master of Science in Computer Science, specializing in Artificial Intelligence",
+      "institution": "Damietta University",
+      "location": "Damietta, Egypt",
+      "period": "Current"
+    },
+    {
+      "degree": "Bachelor of Computers & Artificial Intelligence Department of AI",
+      "institution": "Delta University for Science and Technology",
+      "location": "Gamesa, Egypt",
+      "period": "2022 - Current"
+    }
+  ],
+  "certifications": [
+    "Generative AI - ITIDA GIGs (2025)",
+    "ML Course - Digital Egypt Pioneers Initiative (2025)",
+    "AI for Software Developers - ITIDA (2024)",
+    "Web Dev Fundamentals - IBM SkillsBuild (2025)",
+    "Full Stack Web Dev Diploma - Route IT (2024)",
+    "Web Development - ITIDA/TIEC/Creativa (2024)"
+  ],
+  "additionalTraining": [
+    "Introduction to Generative AI & Machine Learning with Big Data - Coursera (2024)",
+    "Relational Database Design & Introduction to Databases - Coursera (2024)",
+    "AI Engineering with IBM: NLP, Computer Vision, Keras, Machine Learning, and Deep Learning - Coursera (2024)",
+    "TensorFlow Developer: Machine Learning, Deep Learning, NLP, and Time Series - DeepLearning.AI (2024)",
+    "Linux Commands and Shell Scripts - Coursera (2024)",
+    "Certified Data Scientist Professional (CDSP): AI, Deep Learning, Machine Learning, and Data Science - Udacity (2023)",
+    "Deep Learning A-Z: Hands-On Artificial Neural Networks - Udemy (2023)",
+    "Front-End Development, Linear Classifiers in Python, Intermediate SQL, and Tree-Based Machine Learning - DataCamp (2022)",
+    "R Programming and Computer Vision - M3aarf (2022)",
+    "Python Programming and Database Fundamentals - Mahara-Tech (2021)"
+  ],
+  "experience": [
+    {
+      "title": "Web Developer Mentor - Project-Based (Appointed)",
+      "company": "Oneverty",
+      "location": "Remote, Egypt",
+      "period": "Apr 2026 - Oct 2026",
+      "bullets": [
+        "Engineered a scalable ASP.NET Core stack using EF Core, Redis, Hangfire, and message queues; exposed Swagger/OpenAPI for the internal team and improved operational efficiency by 25%.",
+        "Led an 8-person engineering team delivering startup web projects using .NET, Docker, and message queues, improving delivery speed by 40%."
+      ]
+    },
+    {
+      "title": "Web Developer",
+      "company": "Etronic",
+      "location": "Remote, Egypt",
+      "period": "Apr 2025 - Apr 2026",
+      "bullets": [
+        "Designed and deployed a full-stack solution with Next.js, NestJS, FastAPI, and PostgreSQL on Docker-based AWS EC2 instances; automated CI/CD pipelines to serve over 10K monthly requests and support a targeted 50-75% scale-up.",
+        "Scaled resilient RESTful APIs to achieve 99.9% uptime and reduce system latency by 20% across enterprise workflows.",
+        "Optimized backend queries and database performance, reducing page load time by 60% across 10K+ monthly requests."
+      ]
+    },
+    {
+      "title": "Front-End Intern",
+      "company": "Athar",
+      "location": "Damietta, Egypt",
+      "period": "Dec 2024 - Feb 2025",
+      "bullets": [
+        "Integrated Angular frontend components with microservices and Redis caching on Google Cloud Platform, improving interaction speed by 25% through optimized API Gateway endpoints.",
+        "Coordinated frontend components with databases and cloud services, implementing optimized microservices and Redis caching to improve application responsiveness."
+      ]
+    },
+    {
+      "title": "UI/UX Developer",
+      "company": "UIS Company",
+      "location": "Damietta, Egypt",
+      "period": "Dec 2024 - Mar 2025",
+      "bullets": [
+        "Built responsive frontend layouts and UI components with attention to design principles and visual consistency.",
+        "Designed responsive web and mobile interfaces using Figma and Auto Layout.",
+        "Translated design ideas into user-friendly web interfaces focused on usability and mobile presentation."
+      ]
+    },
+    {
+      "title": "AI Engineer Freelancer",
+      "company": "Upwork",
+      "location": "Remote, Egypt",
+      "period": "May 2024 - Present",
+      "stack": "PyTorch, TensorFlow, Keras, Scikit-learn, OpenCV, Hugging Face Transformers",
+      "bullets": [
+        "Built and deployed AI-powered applications, including chatbots, recommendation platforms, and computer vision models.",
+        "Developed REST APIs with FastAPI to serve machine learning models in production.",
+        "Applied data preprocessing, feature engineering, and model optimization techniques to real-world datasets."
+      ]
+    },
+    {
+      "title": "Mobile Dart App Intern",
+      "company": "Custom Tech",
+      "location": "Damietta, Egypt",
+      "period": "Jun 2024 - Jul 2024",
+      "stack": "Flutter, Dart, Firebase, React, Android Studio, Framer Motion, PostgreSQL, Docker, AWS EC2",
+      "bullets": [
+        "Contributed to developing a cross-platform mobile application using Flutter and Dart.",
+        "Integrated Firebase services for real-time data handling across mobile and web platforms."
+      ]
+    },
+    {
+      "title": "UI/UX Mobile Developer",
+      "company": "UIS Company",
+      "location": "Damietta, Egypt",
+      "period": "Dec 2023 - Dec 2024",
+      "stack": "React, Expo, Material UI (MUI), CI/CD, Firebase Firestore, Docker",
+      "bullets": [
+        "Developed responsive user interfaces and contributed to mobile-first design.",
+        "Implemented responsive layouts and UI components, improving responsiveness by 70%."
+      ]
+    },
+    {
+      "title": "Artificial Intelligence Intern",
+      "company": "CodSoft",
+      "location": "Cairo, Egypt",
+      "period": "Nov 2023 - Feb 2024",
+      "stack": "LangChain, LangGraph, LlamaIndex, Computer Vision",
+      "bullets": [
+        "Developed NLP and computer vision models, including chatbots, face recognition, and image captioning.",
+        "Improved model performance by 30% through hyperparameter tuning and pipeline optimization."
+      ]
+    },
+    {
+      "title": "Flutter & Mobile Intern",
+      "company": "AMIT Academy",
+      "location": "Cairo, Egypt",
+      "period": "Aug 2023 - Sep 2023",
+      "stack": "React Native, Framer Motion, CI/CD, Git",
+      "bullets": [
+        "Collaborated with team members using Git to organize modifications and assign tasks.",
+        "Contributed to improving UI responsiveness by 30%.",
+        "Supported workflow efficiency and code management through collaborative version-control practices."
+      ]
+    },
+    {
+      "title": "Data Analytics Consulting Intern",
+      "company": "Forage",
+      "location": "Damietta, Egypt",
+      "period": "2023",
+      "bullets": [
+        "Performed exploratory data analysis and predictive modeling.",
+        "Built Power BI and Tableau dashboards across data modeling, model building and interpretation, machine learning production, and quality assurance."
+      ]
+    },
+    {
+      "title": "AI Developer Intern",
+      "company": "Instant Software Company",
+      "location": "Cairo, Egypt",
+      "period": "Nov 2022 - Dec 2022",
+      "stack": "RAG, embeddings, vector databases, Ollama",
+      "bullets": [
+        "Built AI-powered tools for real-world automation and reduced an ML algorithm loss function by 80% in web systems.",
+        "Tested and validated AI algorithm outputs to support reliability in production environments."
+      ]
+    },
+    {
+      "title": "AI Developer Intern",
+      "company": "Route Software Development Academy",
+      "location": "Cairo, Egypt",
+      "period": "May 2022 - Jun 2022",
+      "stack": "YOLOv5, YOLOv8, Faster R-CNN, CNNs, NLP, Semantic Kernel",
+      "bullets": [
+        "Developed a CNN model achieving 92% accuracy for real-time facial emotion detection, supporting sentiment analysis and user-experience applications."
+      ]
+    },
+    {
+      "title": "Front-End Developer Intern",
+      "company": "BlackStone eIT",
+      "location": "Mansoura, Egypt",
+      "period": "2021 - 2022",
+      "bullets": [
+        "Worked with HTML, CSS, and JavaScript; gained exposure to React and Angular and created responsive layouts using front-end design principles."
+      ]
+    },
+    {
+      "title": "Junior Graphic Designer",
+      "company": "Egy Designer Company",
+      "location": "Remote, Egypt",
+      "period": "Dec 2021 - Aug 2022",
+      "bullets": [
+        "Created digital and print visuals for branding, social media, and promotional materials, maintaining typography, layout, and color consistency.",
+        "Used Adobe Creative Suite, Figma, Canva, and Affinity Designer to deliver polished, brand-aligned creative assets.",
+        "Optimized visual assets for web performance and accessibility.",
+        "Collaborated with team members to translate briefs into visual work for online and print use."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "NovaGates - Enterprise Platform",
+      "year": "2026",
+      "stack": "Next.js, React.js, TypeScript, FastAPI, MongoDB, Redis, Docker",
+      "bullets": [
+        "Debugged and enhanced platform modules covering dashboards, admin workflows, database integration, OIDC authentication, and AI workflows.",
+        "Improved operational efficiency by 40% through platform enhancements and system optimization."
+      ]
+    },
+    {
+      "name": "Agrifo - Crop Intelligence Platform",
+      "year": "2026",
+      "stack": "ASP.NET Core, EF Core, T-SQL, JWT, Swagger, LINQ, Hangfire, Serilog, OpenTelemetry",
+      "bullets": [
+        "Developed 8-12 API endpoints for crop intelligence and CRUD services using dependency injection, middleware, async/await, and LINQ.",
+        "Implemented Redis caching, Hangfire background jobs, and Serilog/OpenTelemetry, improving backend processing efficiency by 20%."
+      ]
+    },
+    {
+      "name": "SmilePro - Clinic Management System",
+      "year": "2026",
+      "stack": "Node.js, Express.js, REST APIs, Webhooks, OAuth2, CI/CD, WhatsApp integration, MUI, Framer Motion",
+      "bullets": [
+        "Developed a clinic management solution with automated appointment reminders and an administrative dashboard.",
+        "Reduced missed appointments by 35% through automated communication and appointment-management workflows."
+      ]
+    },
+    {
+      "name": "RestoPoint - Restaurant ERP & POS",
+      "year": "2025",
+      "stack": "Angular, TypeScript, Google Cloud Platform, API Gateway, PostgreSQL",
+      "bullets": [
+        "Integrated four core modules through REST APIs: POS, reservations, Kitchen Display System (KDS), and online ordering.",
+        "Connected modules through a shared PostgreSQL backend to support unified restaurant operations."
+      ]
+    },
+    {
+      "name": "Medical RAG Chatbot",
+      "year": "2025",
+      "stack": "C#, ASP.NET Core, WebSockets, Python, Hugging Face, RAG, LlamaIndex, LLaMA 3.3",
+      "bullets": [
+        "Developed a retrieval-augmented generation pipeline using LlamaIndex, LLaMA 3.3, and Hugging Face embeddings.",
+        "Implemented context-aware response generation for medical information retrieval and conversational interactions."
+      ]
+    },
+    {
+      "name": "Advanced Tooth X-Ray Disease Detection",
+      "year": "2024",
+      "stack": "Deep Learning, YOLOv5, YOLOv8, Faster R-CNN",
+      "bullets": ["Built an AI-based system to detect dental conditions in X-ray images using deep-learning models."]
+    },
+    {
+      "name": "Skin Cancer Prediction",
+      "year": "2024",
+      "stack": "CNNs, Deep Learning, Medical Imaging",
+      "bullets": ["Created a deep-learning model to detect skin cancer from medical images, achieving 78% classification accuracy."]
+    },
+    {
+      "name": "3D Face Reconstruction Using Generative AI",
+      "year": "2025",
+      "stack": "Generative AI, GANs, MiDaS-DPT, Computer Vision",
+      "bullets": ["Combined generative and depth-prediction architectures to transform 2D facial sketches and images into 3D face models."]
+    },
+    {
+      "name": "CMATE - Virtual Try-On System",
+      "year": "2024",
+      "stack": "Python, Image Processing, Computer Vision, Containerized Deployment",
+      "bullets": ["Built a full-stack-ready prototype enabling virtual try-on experiences for e-commerce applications."]
+    },
+    {
+      "name": "Voice/Text-to-Image Generative AI",
+      "year": "2024",
+      "stack": "Multimodal AI, Deep Learning, GANs",
+      "bullets": ["Developed an AI-powered concept for generating images from voice or text input."]
+    },
+    {
+      "name": "Topic Recognition Chatbot",
+      "year": "2025",
+      "stack": "NLP, Machine Learning, Chatbots",
+      "bullets": ["Built a chatbot that recognizes and analyzes conversation topics using NLP and machine-learning algorithms."]
+    },
+    {
+      "name": "Chat with Your PDF",
+      "year": "2023",
+      "stack": "OpenAI LLM, NLP, Document Analysis",
+      "bullets": ["Developed an AI chatbot that extracts and interacts with PDF text to support document analysis."]
+    },
+    {
+      "name": "Real-Time Object Detection",
+      "year": "2023",
+      "stack": "OpenCV, Computer Vision",
+      "bullets": ["Built a real-time object-detection model for practical surveillance and automation applications."]
+    },
+    {
+      "name": "Mall Customer Segmentation",
+      "year": "2024",
+      "stack": "Unsupervised Machine Learning, Clustering, Data Analysis",
+      "bullets": ["Applied and evaluated clustering algorithms to segment mall customers."]
+    },
+    {
+      "name": "eCommerce Purchase Analysis",
+      "year": "2023",
+      "stack": "Python, Clustering, Data Analysis",
+      "bullets": ["Segmented customers by purchasing behavior and demographics to inform targeted marketing campaigns."]
+    },
+    {
+      "name": "Telecom Churn Predictions",
+      "year": "2023",
+      "stack": "Machine Learning, Classification, Predictive Modeling",
+      "bullets": ["Applied classification algorithms to predict telecom customer churn and evaluated model accuracy."]
+    },
+    {
+      "name": "Recommendation System",
+      "year": "2022",
+      "stack": "Python, K-Nearest Neighbors, Data Preprocessing",
+      "bullets": ["Built a book recommendation system using K-Nearest Neighbors to personalize suggestions based on user preferences."]
+    },
+    {
+      "name": "Houses Price Predictions",
+      "year": "2022",
+      "stack": "Machine Learning, Regression, Predictive Modeling",
+      "bullets": ["Evaluated regression models to select an efficient approach for predicting house prices."]
+    },
+    {
+      "name": "Preprocess Loan Data",
+      "year": "2022",
+      "stack": "Python, Data Cleansing, ETL, Feature Engineering",
+      "bullets": ["Applied data cleansing, feature selection, and feature-engineering techniques to loan data."]
+    },
+    {
+      "name": "Employee and Countries Data API",
+      "year": "2023",
+      "stack": "Web Services, JSON",
+      "bullets": ["Collected data through web services and loaded it in JSON format."]
+    },
+    {
+      "name": "Weather and Books Data Collection",
+      "year": "2021",
+      "stack": "Python, Web Scraping, CSV, Databases",
+      "bullets": ["Scraped weather and book data and saved the results to CSV files and databases."]
+    },
+    {
+      "name": "TMDB Movies Analysis",
+      "year": "2021",
+      "stack": "Python, Exploratory Data Analysis, Data Visualization",
+      "bullets": ["Performed exploratory data analysis and visualized a movie dataset."]
+    },
+    {
+      "name": "Titanic Analysis Project",
+      "year": "2021",
+      "stack": "Python, Selenium, Google Cloud Console, Data Visualization",
+      "bullets": ["Visualized data using charts, plots, and maps to identify patterns and trends."]
+    },
+    {
+      "name": "Gym Reservation Bot",
+      "year": "2021",
+      "stack": "Python, Selenium, Google Cloud, Linux",
+      "bullets": ["Developed an automated gym reservation bot using Selenium on a Linux virtual machine in Google Cloud."]
+    },
+    {
+      "name": "Ticket Price Calculator App",
+      "year": "2020",
+      "stack": "Java, Android Studio",
+      "bullets": ["Created an Android application to calculate museum trip ticket prices in New York City."]
+    },
+    {
+      "name": "Transaction Management GUI",
+      "year": "2020",
+      "stack": "Java, JavaFX",
+      "bullets": ["Designed a sample banking transaction system simulating account creation and deposits, with a JavaFX interface."]
+    },
+    {
+      "name": "Speech Recognition & Text-to-Speech",
+      "year": "2020",
+      "stack": "Python, Speech Recognition, AI Systems",
+      "bullets": ["Built speech-recognition and text-to-speech systems for accessibility and automation."]
+    },
+    {
+      "name": "Thanos.py",
+      "year": "2024",
+      "stack": "Python, OS, Random, Time",
+      "bullets": ["Created a file-processing script that selects and removes random data, with timed execution."]
+    }
+  ],
+  "skills": [
+    { "label": "Languages", "value": "Python, C#, C++, Java, C, JavaScript, TypeScript, HTML/CSS, SQL, R" },
+    { "label": "Backend & APIs", "value": "ASP.NET Core, FastAPI, NestJS, Node.js, Express.js, RESTful APIs, WebSockets" },
+    { "label": "Frontend & Mobile", "value": "React, Next.js, Angular, Flutter, Dart, Expo, Material UI" },
+    { "label": "AI & Data", "value": "Machine Learning, Deep Learning, LLMs, RAG, NLP, Computer Vision, PyTorch, TensorFlow, Keras, Scikit-learn, OpenCV, Hugging Face" },
+    { "label": "Databases & Infrastructure", "value": "PostgreSQL, MongoDB, Redis, Firebase, Docker, AWS EC2, Google Cloud Platform, CI/CD, Hangfire, Serilog, OpenTelemetry" },
+    { "label": "Tools", "value": "Git, GitHub, Swagger/OpenAPI, Figma, Power BI, Tableau, Selenium, Android Studio" }
+  ],
+  "languages": "Arabic (Native), English (IELTS 6 / B2), German (Good), Spanish (Acceptable)",
+  "achievements": [
+    "Spring 2026 - Reached the quarter-finals after presenting a project in the Rally Competition.",
+    "Spring 2025 - Volunteer, AI Pioneers Community, Machine Learning Section, Delta University for Science and Technology.",
+    "Spring 2025 - Volunteer, ICPC (International Collegiate Programming Contest), Media Section, Delta University for Science and Technology.",
+    "Spring 2024 - Placed fifth while presenting a project in a competition.",
+    "Spring 2024 - Led a four-member chapter working toward community-service and academic goals.",
+    "Spring 2023 - Recognized as an Outstanding Student at the college level during College Scientific Day.",
+    "Spring 2025 - Volunteer, PKS Community, Graphic Design Section."
+  ],
+  "missingProjectsNote": "Two additional project descriptions were referenced but not supplied; they have not been added."
+}
