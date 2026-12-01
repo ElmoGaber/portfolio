@@ -32,7 +32,7 @@ const translations = {
     // Hero Section
     heroTitle: "Momen Tarek",
     heroDescription:
-      "AI & Web Developer Engineer with a data science focus seeking a role in an impactful organization. Possessing 4 years of experience in Java, Python, and C++, and 3 years in writing efficient code. Fluent in English, German and Spanish. Detail-oriented, organized, and customer-focused with experience in demanding environments. Forward-thinking professional capable of handling multiple projects, and skilled in design software.",
+      "AI & Full-Stack Software Engineer with hands-on experience developing AI-powered applications, backend systems, and scalable web solutions. Skilled in Python, C#, ASP.NET Core, FastAPI, React, and modern AI technologies, including Machine Learning, Deep Learning, LLMs, RAG, and AI Agents. Experienced in building RESTful APIs, working with databases and external services, and deploying containerized applications using Docker. Strong problem-solving and analytical skills, with experience collaborating in development teams and delivering practical software solutions.",
     viewProjects: "View Projects",
     contactMe: "Contact Me",
 
@@ -1491,7 +1491,7 @@ const translations = {
     // Hero Section
     heroTitle: "مؤمن طارق",
     heroDescription:
-      "طالب ذكاء اصطناعي متخصص في علوم البيانات يسعى للعمل في منظمة مؤثرة. يمتلك 4 سنوات من الخبرة في Java و Python و C++، و3 سنوات في كتابة الكود الفعال. يتقن الإنجليزية والألمانية والإسبانية. لديه سنتان من الخبرة في البيئات الصعبة، ويتميز بالدقة والتنظيم والتركيز على العملاء. متدرب طموح يسعى للحصول على درجة في البرمجيات، قادر على التعامل مع مشاريع متعددة، وماهر في برامج التصميم.",
+      "مهندس ذكاء اصطناعي وبرمجيات متكاملة، لديه خبرة عملية في تطوير تطبيقات مدعومة بالذكاء الاصطناعي وأنظمة خلفية وحلول ويب قابلة للتوسع. يمتلك مهارات في Python وC# وASP.NET Core وFastAPI وReact وتقنيات الذكاء الاصطناعي الحديثة، بما في ذلك تعلم الآلة والتعلم العميق والنماذج اللغوية الكبيرة وRAG ووكلاء الذكاء الاصطناعي. لديه خبرة في بناء واجهات RESTful والعمل مع قواعد البيانات والخدمات الخارجية ونشر التطبيقات باستخدام Docker.",
     viewProjects: "عرض المشاريع",
     contactMe: "تواصل معي",
 

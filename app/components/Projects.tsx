@@ -17,8 +17,8 @@ export default function Projects() {
     {
       title: "NovaGates — Enterprise Platform",
       description: "Debugged and enhanced enterprise platform modules, including dashboards, admin workflows, database integration, OIDC authentication, and AI workflows. Improved operational efficiency by 40% through platform enhancements and system optimization.",
-      mainImage: "https://images.unsplash.com/photo-1551288049-bebda4e3b8e8?q=80&w=2940&auto=format&fit=crop",
-      images: [{ url: "https://images.unsplash.com/photo-1551288049-bebda4e3b8e8?q=80&w=2940&auto=format&fit=crop", alt: "Enterprise analytics dashboard" }],
+      mainImage: "/project-images/novagates-platform.png",
+      images: [{ url: "/project-images/novagates-platform.png", alt: "Enterprise analytics dashboard for NovaGates" }],
       tags: ["Next.js", "React.js", "TypeScript", "FastAPI", "MongoDB", "Redis", "Docker"],
       github: "",
       demo: "#",
@@ -394,19 +394,11 @@ export default function Projects() {
       title: "3D Face Reconstruction Using Generative AI",
       description:
         "Transforms 2D facial sketches and images into realistic 3D face models using generative AI and depth prediction by combining GANs and MiDaS-DPT architectures.",
-      mainImage: "https://images.unsplash.com/photo-1550258987-920a2eae23e7?w=1200&q=80",
+      mainImage: "/project-images/3d-face-reconstruction.png",
       images: [
         {
-          url: "https://images.unsplash.com/photo-1550258987-920a2eae23e7?w=1200&q=80",
-          alt: "3D face reconstruction",
-        },
-        {
-          url: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1200&q=80",
-          alt: "Face modeling AI",
-        },
-        {
-          url: "https://images.unsplash.com/photo-1535378917042-10a22c9db878?w=1200&q=80",
-          alt: "3D generation technology",
+          url: "/project-images/3d-face-reconstruction.png",
+          alt: "Generative AI 3D facial reconstruction mesh",
         },
       ],
       tags: ["3D Reconstruction", "Generative AI", "Computer Vision"],
@@ -446,19 +438,11 @@ export default function Projects() {
       title: "CMATE – Virtual Try On System",
       description:
         "Built as a full-stack ready prototype with Python and image processing, enabling virtual try-on experiences with containerized deployment for e-commerce applications.",
-      mainImage: "https://images.unsplash.com/photo-1556821552-ec7e69cd1491?w=1200&q=80",
+      mainImage: "/project-images/cmate-virtual-try-on.png",
       images: [
         {
-          url: "https://images.unsplash.com/photo-1556821552-ec7e69cd1491?w=1200&q=80",
-          alt: "Virtual try-on technology",
-        },
-        {
-          url: "https://images.unsplash.com/photo-1595814726663-06b3b1e0bfd4?w=1200&q=80",
-          alt: "Fashion e-commerce solution",
-        },
-        {
-          url: "https://images.unsplash.com/photo-1524156202865-69616f6d4852?w=1200&q=80",
-          alt: "Image processing for fashion",
+          url: "/project-images/cmate-virtual-try-on.png",
+          alt: "Virtual fashion try-on with augmented reality fitting",
         },
       ],
       tags: ["Computer Vision", "Full-Stack", "E-commerce"],
@@ -472,19 +456,11 @@ export default function Projects() {
       title: "Voice Text to Image Generative AI",
       description:
         "AI-powered multimodal system that generates images from voice or text input using deep learning and generative adversarial networks (GANs) for creative content generation.",
-      mainImage: "https://images.unsplash.com/photo-1577720643272-265e434f8bdf?w=1200&q=80",
+      mainImage: "/project-images/voice-text-image-ai.png",
       images: [
         {
-          url: "https://images.unsplash.com/photo-1577720643272-265e434f8bdf?w=1200&q=80",
-          alt: "Text to image generation",
-        },
-        {
-          url: "https://images.unsplash.com/photo-1535378917042-10a22c9db878?w=1200&q=80",
-          alt: "AI image synthesis",
-        },
-        {
-          url: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1200&q=80",
-          alt: "Generative AI models",
+          url: "/project-images/voice-text-image-ai.png",
+          alt: "Voice-driven generative AI image creation",
         },
       ],
       tags: ["GANs", "Multimodal AI", "Image Generation"],
@@ -524,19 +500,11 @@ export default function Projects() {
       title: "Recommendation System",
       description:
         "Built a book recommendation system using K-Nearest Neighbors (KNN) algorithm, providing personalized book suggestions based on user preferences and reading history.",
-      mainImage: "https://images.unsplash.com/photo-1507842217343-583f7270bfba?q=80&w=1200&auto=format&fit=crop",
+      mainImage: "/project-images/recommendation-system.png",
       images: [
         {
-          url: "https://images.unsplash.com/photo-1507842217343-583f7270bfba?q=80&w=1200&auto=format&fit=crop",
-          alt: "Book recommendation system",
-        },
-        {
-          url: "https://images.unsplash.com/photo-1532012197267-da84d127e765?q=80&w=1200&auto=format&fit=crop",
-          alt: "KNN algorithm visualization",
-        },
-        {
-          url: "https://images.unsplash.com/photo-1512820790803-83ca734da794?q=80&w=1200&auto=format&fit=crop",
-          alt: "Personalization engine",
+          url: "/project-images/recommendation-system.png",
+          alt: "Book recommendation system visualization",
         },
       ],
       tags: ["KNN", "Machine Learning", "Recommendation"],
@@ -576,19 +544,11 @@ export default function Projects() {
       title: "TMDB Movies Analysis",
       description:
         "Comprehensive exploratory data analysis (EDA) project on TMDB movie dataset with data visualization, preprocessing, and insights into movie trends and patterns.",
-      mainImage: "https://images.unsplash.com/photo-1515634928627-7a3c3d16b5c2?w=1200&q=80",
+      mainImage: "/project-images/tmdb-movie-analysis.png",
       images: [
         {
-          url: "https://images.unsplash.com/photo-1515634928627-7a3c3d16b5c2?w=1200&q=80",
-          alt: "Movie analysis dashboard",
-        },
-        {
-          url: "https://images.unsplash.com/photo-1551288049-bebda4e3b8e8?w=1200&q=80",
-          alt: "Data visualization",
-        },
-        {
-          url: "https://images.unsplash.com/photo-1448375240586-882707db888b?w=1200&q=80",
-          alt: "EDA process",
+          url: "/project-images/tmdb-movie-analysis.png",
+          alt: "TMDB movie analytics and cinema visualization",
         },
       ],
       tags: ["EDA", "Data Visualization", "Movies"],
@@ -654,19 +614,11 @@ export default function Projects() {
       title: "Gatsby Fashion E-Commerce Store",
       description:
         "Built a full-stack fashion e-commerce website with product browsing, categories filtering (men/women/accessories), shopping system, blog/journal integration, and promotional landing pages.",
-      mainImage: "https://images.unsplash.com/photo-1595814726663-06b3b1e0bfd4?w=1200&q=80",
+      mainImage: "/project-images/gatsby-fashion-store.png",
       images: [
         {
-          url: "https://images.unsplash.com/photo-1595814726663-06b3b1e0bfd4?w=1200&q=80",
-          alt: "Fashion e-commerce store",
-        },
-        {
-          url: "https://images.unsplash.com/photo-1556821552-ec7e69cd1491?w=1200&q=80",
-          alt: "Fashion product catalog",
-        },
-        {
-          url: "https://images.unsplash.com/photo-1524156202865-69616f6d4852?w=1200&q=80",
-          alt: "Online fashion boutique",
+          url: "/project-images/gatsby-fashion-store.png",
+          alt: "Gatsby fashion e-commerce boutique",
         },
       ],
       tags: ["Gatsby", "E-Commerce", "Fashion"],
