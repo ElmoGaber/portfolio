@@ -1,6 +1,7 @@
 "use client"
 
 import { useState } from "react"
+import Link from "next/link"
 import { AnimatePresence, motion } from "framer-motion"
 import { FaBriefcase, FaCode, FaMobileAlt, FaPaintBrush, FaChevronDown, FaCalendarAlt, FaMapMarkerAlt } from "react-icons/fa"
 import resume from "../data/resume.json"
@@ -74,7 +75,7 @@ export default function Experience() {
         </div>
 
         <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.3 }} viewport={{ once: true }} className="text-center mt-12">
-          <a href="/cv" className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-6 py-3 rounded-full hover:bg-accent transition duration-300 shadow-lg shadow-primary/20">{t("viewFullResume")}</a>
+          <Link href="/cv" className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-6 py-3 rounded-full hover:bg-accent transition duration-300 shadow-lg shadow-primary/20">{t("viewFullResume")}</Link>
         </motion.div>
       </div>
     </section>
